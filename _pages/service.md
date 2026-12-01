@@ -11,6 +11,7 @@ Conference Organization
 
 Technical Program Committee
 ---
+- 2027, ACM Conference on Computer and Communications Security (**CCS**)
 - 2027, Network and Distributed System Security Symposium (**NDSS**)
 - 2027, ACM Asia Conference on Computer and Communications Security (**Asia CCS**)
 - 2026, Trustworthy Agentic Systems, part of the 2026 AAAI Fall Symposium Series (**TAS**)
